@@ -1,5 +1,95 @@
 [
   {
+    "roster_idol": "Imperial Princess",
+    "song_title": "宫灯",
+    "publish_date": "2026-11-16",
+    "aspect_ratio": "vertical",
+    "track_id": "vcuiazfzdu",
+    "filename": "vcuiazfzdu_imperialprincess_mv_宫灯_vertical.mp4",
+    "language": "中文（繁體）",
+    "video_id": "c2b6b426e26d9ebb1d30a04f7855b9d3"
+  },
+  {
+    "roster_idol": "Imperial Princess",
+    "song_title": "Palace lantern",
+    "publish_date": "2026-11-15",
+    "aspect_ratio": "vertical",
+    "track_id": "vcuiazfzdu",
+    "filename": "vcuiazfzdu_imperialprincess_mv_Palace_lantern_vertical.mp4",
+    "language": "English",
+    "video_id": "3022e0c972954d1555a03b42d4c0a26e"
+  },
+  {
+    "roster_idol": "Nova Syndicate",
+    "song_title": "当太阳 再次升起",
+    "publish_date": "2026-11-14",
+    "aspect_ratio": "vertical",
+    "track_id": "ddvluvkyfa",
+    "filename": "ddvluvkyfa_novasyndicate_mv_当太阳_再次升起_vertical.mp4",
+    "language": "中文（繁體）",
+    "video_id": "ed233e692c2740485e45510be2b0f8ef"
+  },
+  {
+    "roster_idol": "Nova Syndicate",
+    "song_title": "When the sun rises again",
+    "publish_date": "2026-11-13",
+    "aspect_ratio": "vertical",
+    "track_id": "ddvluvkyfa",
+    "filename": "ddvluvkyfa_novasyndicate_mv_When_the_sun_rises_again_vertical.mp4",
+    "language": "English",
+    "video_id": "1762c29efd17ec6a3add221d6fdb6de0"
+  },
+  {
+    "roster_idol": "Nova Syndicate",
+    "song_title": "Quand le soleil se lèvera encore",
+    "publish_date": "2026-11-12",
+    "aspect_ratio": "vertical",
+    "track_id": "ddvluvkyfa",
+    "filename": "ddvluvkyfa_novasyndicate_mv_Quand_le_soleil_se_lèvera_encore_vertical.mp4",
+    "language": "Français",
+    "video_id": "8e43b5b7ac92ff3fe87e79afafc74097"
+  },
+  {
+    "roster_idol": "Nova Syndicate",
+    "song_title": "Khi mặt trời lại lên cao",
+    "publish_date": "2026-11-11",
+    "aspect_ratio": "vertical",
+    "track_id": "ddvluvkyfa",
+    "filename": "ddvluvkyfa_novasyndicate_mv_Khi_mặt_trời_lại_lên_cao_vertical.mp4",
+    "language": "Việt",
+    "video_id": "6e2ac5726ff7bd9f3319fb776e26d949"
+  },
+  {
+    "roster_idol": "Nova Syndicate",
+    "song_title": "Cuando el sol vuelva a salir",
+    "publish_date": "2026-11-10",
+    "aspect_ratio": "vertical",
+    "track_id": "ddvluvkyfa",
+    "filename": "ddvluvkyfa_novasyndicate_mv_Cuando_el_sol_vuelva_a_salir_vertical.mp4",
+    "language": "Español",
+    "video_id": "9b28845616fdd0f9302cab7c7d72aa98"
+  },
+  {
+    "roster_idol": "Imperial Princess",
+    "song_title": "以字動皇",
+    "publish_date": "2026-11-09",
+    "aspect_ratio": "vertical",
+    "track_id": "pffwpfjosd",
+    "filename": "pffwpfjosd_imperialprincess_mv_以字動皇_vertical.mp4",
+    "language": "中文（繁體）",
+    "video_id": "3dba4fe4dd94362b87f0831423c1323e"
+  },
+  {
+    "roster_idol": "Imperial Princess",
+    "song_title": "Characters become heart",
+    "publish_date": "2026-11-08",
+    "aspect_ratio": "vertical",
+    "track_id": "pffwpfjosd",
+    "filename": "pffwpfjosd_imperialprincess_mv_Characters_become_heart_vertical.mp4",
+    "language": "English",
+    "video_id": "e89e56c5fa003db5f8d1270b27556c9c"
+  },
+  {
     "roster_idol": "Pixie and AR",
     "song_title": "那些好时光",
     "publish_date": "2026-11-07",
@@ -608,95 +698,5 @@
     "filename": "ylvkthstgd_novasyndicate_mv_Juntos_en_amor_vertical.mp4",
     "language": "Español",
     "video_id": "8f10fa4c507c5a92859ec548ae429656"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "En amour ensemble",
-    "publish_date": "2026-09-07",
-    "aspect_ratio": "vertical",
-    "track_id": "ylvkthstgd",
-    "filename": "ylvkthstgd_novasyndicate_mv_En_amour_ensemble_vertical.mp4",
-    "language": "Français",
-    "video_id": "6ef6386839f7386c98faaf66a1438412"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "Bên nhau yêu thương",
-    "publish_date": "2026-09-06",
-    "aspect_ratio": "vertical",
-    "track_id": "ylvkthstgd",
-    "filename": "ylvkthstgd_novasyndicate_mv_Bên_nhau_yêu_thương_vertical.mp4",
-    "language": "Việt",
-    "video_id": "0691421aea2b04e00e610de8cfd979eb"
-  },
-  {
-    "roster_idol": "Pixie and AR",
-    "song_title": "你是我的爱使命",
-    "publish_date": "2026-09-05",
-    "aspect_ratio": "vertical",
-    "track_id": "mjxfophftq",
-    "filename": "mjxfophftq_pixiear_mv_你是我的爱使命_vertical.mp4",
-    "language": "中文（繁體）",
-    "video_id": "158e9913d1dc75bc15cf20d77e15c473"
-  },
-  {
-    "roster_idol": "Pixie and AR",
-    "song_title": "Tu es ma mission d’amour",
-    "publish_date": "2026-09-04",
-    "aspect_ratio": "vertical",
-    "track_id": "mjxfophftq",
-    "filename": "mjxfophftq_pixiear_mv_Tu_es_ma_mission_d’amour_vertical.mp4",
-    "language": "Français",
-    "video_id": "85bfbd01e27fce9599f647d774e24dc0"
-  },
-  {
-    "roster_idol": "Pixie and AR",
-    "song_title": "my mission of love",
-    "publish_date": "2026-09-03",
-    "aspect_ratio": "vertical",
-    "track_id": "mjxfophftq",
-    "filename": "mjxfophftq_pixiear_mv_my_mission_of_love_vertical.mp4",
-    "language": "English",
-    "video_id": "07c0fa3fab3376a2f4e71365ca2a8303"
-  },
-  {
-    "roster_idol": "Pixie and AR",
-    "song_title": "Eres mi misión de amor",
-    "publish_date": "2026-09-02",
-    "aspect_ratio": "vertical",
-    "track_id": "mjxfophftq",
-    "filename": "mjxfophftq_pixiear_mv_Eres_mi_misión_de_amor_vertical.mp4",
-    "language": "Español",
-    "video_id": "cdc115387d5f5b0b9052c5143cc047e3"
-  },
-  {
-    "roster_idol": "Pixie and AR",
-    "song_title": "Em là sứ mệnh tình yêu của anh",
-    "publish_date": "2026-09-01",
-    "aspect_ratio": "vertical",
-    "track_id": "mjxfophftq",
-    "filename": "mjxfophftq_pixiear_mv_Em_là_sứ_mệnh_tình_yêu_của_anh_vertical.mp4",
-    "language": "Việt",
-    "video_id": "965e477b92d7e42962156ba6922e4dd5"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "尽情享受的时代",
-    "publish_date": "2026-08-31",
-    "aspect_ratio": "vertical",
-    "track_id": "rnwmjjiuhe",
-    "filename": "rnwmjjiuhe_novasyndicate_mv_尽情享受的时代_vertical.mp4",
-    "language": "中文（繁體）",
-    "video_id": "bd9da0773fc0c5b4df0e98940228d6be"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "Our lives",
-    "publish_date": "2026-08-30",
-    "aspect_ratio": "vertical",
-    "track_id": "rnwmjjiuhe",
-    "filename": "rnwmjjiuhe_novasyndicate_mv_Our_lives_vertical.mp4",
-    "language": "English",
-    "video_id": "fe8ffc05280722f7f636d116e282d1d8"
   }
 ]
