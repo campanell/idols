@@ -1,5 +1,55 @@
 [
   {
+    "roster_idol": "Pixie and AR",
+    "song_title": "命中注定",
+    "publish_date": "2026-11-21",
+    "aspect_ratio": "vertical",
+    "track_id": "plbzwyctxn",
+    "filename": "plbzwyctxn_pixiear_mv_命中注定_vertical.mp4",
+    "language": "中文（繁體）",
+    "video_id": "aa4b0a6fe823140c1c4747b1d07ef08b"
+  },
+  {
+    "roster_idol": "Pixie and AR",
+    "song_title": "Vốn phải như thế",
+    "publish_date": "2026-11-20",
+    "aspect_ratio": "vertical",
+    "track_id": "plbzwyctxn",
+    "filename": "plbzwyctxn_pixiear_mv_Vốn_phải_như_thế_vertical.mp4",
+    "language": "Việt",
+    "video_id": "13860357cb0a8be92acec6f6006aef30"
+  },
+  {
+    "roster_idol": "Pixie and AR",
+    "song_title": "Meant to be",
+    "publish_date": "2026-11-19",
+    "aspect_ratio": "vertical",
+    "track_id": "plbzwyctxn",
+    "filename": "plbzwyctxn_pixiear_mv_Meant_to_be_vertical.mp4",
+    "language": "English",
+    "video_id": "11b8351fd5e7b6c77f05d59570b5da55"
+  },
+  {
+    "roster_idol": "Pixie and AR",
+    "song_title": "C’était écrit",
+    "publish_date": "2026-11-18",
+    "aspect_ratio": "vertical",
+    "track_id": "plbzwyctxn",
+    "filename": "plbzwyctxn_pixiear_mv_C’était_écrit_vertical.mp4",
+    "language": "Français",
+    "video_id": "d9e48ff65643e4f01c7e249d24a6d032"
+  },
+  {
+    "roster_idol": "Pixie and AR",
+    "song_title": "Así debía ser",
+    "publish_date": "2026-11-17",
+    "aspect_ratio": "vertical",
+    "track_id": "plbzwyctxn",
+    "filename": "plbzwyctxn_pixiear_mv_Así_debía_ser_vertical.mp4",
+    "language": "Español",
+    "video_id": "2f504608420c875fdf30b90689aff27c"
+  },
+  {
     "roster_idol": "Imperial Princess",
     "song_title": "宫灯",
     "publish_date": "2026-11-16",
@@ -648,55 +698,5 @@
     "filename": "odqkdjmpge_pixiear_mv_Bí_mật_của_đôi_ta_vertical.mp4",
     "language": "Việt",
     "video_id": "150fc15c5b0725f961fb95f5b0064c8f"
-  },
-  {
-    "roster_idol": "Imperial Princess",
-    "song_title": "金枝映日明",
-    "publish_date": "2026-09-12",
-    "aspect_ratio": "vertical",
-    "track_id": "mqhlepfabf",
-    "filename": "mqhlepfabf_imperialprincess_mv_金枝映日明_vertical.mp4",
-    "language": "中文（繁體）",
-    "video_id": "1ec8e36c7d994fe2d191ab359a54f74f"
-  },
-  {
-    "roster_idol": "Imperial Princess",
-    "song_title": "Xiao chimes through morning air",
-    "publish_date": "2026-09-11",
-    "aspect_ratio": "vertical",
-    "track_id": "mqhlepfabf",
-    "filename": "mqhlepfabf_imperialprincess_mv_Xiao_chimes_through_morning_air_vertical.mp4",
-    "language": "English",
-    "video_id": "77945ad9f2e7a8028ad2b1eec3689819"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "相爱在一起",
-    "publish_date": "2026-09-10",
-    "aspect_ratio": "vertical",
-    "track_id": "ylvkthstgd",
-    "filename": "ylvkthstgd_novasyndicate_mv_相爱在一起_vertical.mp4",
-    "language": "中文（繁體）",
-    "video_id": "9995664044ababe2f86c5034b08ae30f"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "Together in love",
-    "publish_date": "2026-09-09",
-    "aspect_ratio": "vertical",
-    "track_id": "ylvkthstgd",
-    "filename": "ylvkthstgd_novasyndicate_mv_Together_in_love_vertical.mp4",
-    "language": "English",
-    "video_id": "f0769243cf689e411c7de9f76324bdcb"
-  },
-  {
-    "roster_idol": "Nova Syndicate",
-    "song_title": "Juntos en amor",
-    "publish_date": "2026-09-08",
-    "aspect_ratio": "vertical",
-    "track_id": "ylvkthstgd",
-    "filename": "ylvkthstgd_novasyndicate_mv_Juntos_en_amor_vertical.mp4",
-    "language": "Español",
-    "video_id": "8f10fa4c507c5a92859ec548ae429656"
   }
 ]
